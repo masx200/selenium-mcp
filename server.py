@@ -85,20 +85,20 @@ def navigate(url: str):
         return f"Error navigating: {str(e)}"
 
 
-@mcp.tool()
-def close_session():
-    """
-    Close the current browser session
-    """
-    try:
-        driver = get_driver()
-        driver.quit()
-        session_id = state["current_session"]
-        del state["drivers"][session_id]
-        state["current_session"] = None
-        return f"Browser session {session_id} closed"
-    except Exception as e:
-        return f"Error closing session: {str(e)}"
+# @mcp.tool()
+# def close_session():
+#     """
+#     Close the current browser session
+#     """
+#     try:
+#         driver = get_driver()
+#         driver.quit()
+#         session_id = state["current_session"]
+#         del state["drivers"][session_id]
+#         state["current_session"] = None
+#         return f"Browser session {session_id} closed"
+#     except Exception as e:
+#         return f"Error closing session: {str(e)}"
 
 
 @mcp.tool()
