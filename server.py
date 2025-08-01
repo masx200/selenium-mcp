@@ -408,3 +408,9 @@ def cleanup():
             print(f"Error closing browser session {session_id}: {e}")
     state["drivers"].clear()
     state["current_session"] = None
+
+
+
+if __name__ == "__main__":
+    # Initialize and run the server
+    mcp.run(transport='stdio')
